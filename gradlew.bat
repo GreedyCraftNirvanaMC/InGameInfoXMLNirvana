@@ -38,6 +38,13 @@ for %%i in ("%APP_HOME%") do set APP_HOME=%%~fi
 @rem Add default JVM options here. You can also use JAVA_OPTS and GRADLE_OPTS to pass JVM options to this script.
 set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m"
 
+@rem Windows 注册表可能缺少解压安装的 JDK，仅在本脚本的局部作用域内补充工具链候选目录。
+if not defined IGI_LOCAL_JDK21 (
+    for /d %%J in ("%ProgramFiles%\Java\*jdk21*" "%ProgramFiles%\Java\*jdk-21*") do (
+        if exist "%%~fJ\bin\javac.exe" set "IGI_LOCAL_JDK21=%%~fJ"
+    )
+)
+
 @rem Find java.exe
 if defined JAVA_HOME goto findJavaFromJavaHome
 

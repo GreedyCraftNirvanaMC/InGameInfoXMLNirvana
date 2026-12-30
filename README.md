@@ -154,8 +154,12 @@ installed Java 21 toolchain. Automatic JDK downloads are disabled.
 .\gradlew.bat runServer
 ```
 
-If Gradle cannot detect the JDK, pass
-`"-Dorg.gradle.java.installations.paths=C:/path/to/jdk-21"` to the wrapper.
+Gradle also checks `JDK21_HOME` and `JAVA_HOME_21_X64`. On Windows,
+`gradlew.bat` supplies a local JDK 21 candidate from `%ProgramFiles%\Java`
+for installations missing from the registry. This leaves `JAVA_HOME` and
+`PATH` unchanged. For other locations, pass
+`"-Dorg.gradle.java.installations.paths=C:/path/to/jdk-21"` to the wrapper
+or set the toolchain location in your IDE.
 The client uses `run/` and the development server uses `run/server/`. The
 distributable JAR is in `build/libs/`.
 
