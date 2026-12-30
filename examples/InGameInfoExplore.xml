@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<config>
+    <lines at="topleft">
+        <line>
+            <str>$e坐标  $f{xi}  {yi}  {zi}</str>
+        </line>
+        <line>
+            <str>$e亮度  $f{light}  $7/  $f{lighteye}</str>
+        </line>
+        <line>
+            <str>$e群系  $f{biome}  </str>
+            <if>
+                <var>slimes</var>
+                <str>$a史莱姆</str>
+                <str/>
+            </if>
+        </line>
+        <line>
+            <str>$e区块  $f{chunkx}  {chunkz}</str>
+        </line>
+    </lines>
+    <lines at="topcenter">
+        <line>
+            <str>{directionhud}</str>
+        </line>
+        <line>
+            <str>$7{axisdirection}</str>
+        </line>
+    </lines>
+    <lines at="topright">
+        <line>
+            <str>$a{fps} FPS $f {pingicon} {ping} ms</str>
+        </line>
+        <line>
+            <str>$e时间  $f{mctime}</str>
+        </line>
+        <line>
+            <str>$e内存  $f</str>
+            <round>
+                <pct>
+                    <var>memused</var>
+                    <var>memmax</var>
+                </pct>
+                <str>1</str>
+            </round>
+            <str>%</str>
+        </line>
+    </lines>
+    <lines at="middleleft">
+        <line>
+            <if>
+                <not>
+                    <equal>
+                        <var>mainhandname</var>
+                        <str/>
+                    </equal>
+                </not>
+                <str>{mainhandlargeicon}  {mainhandname}</str>
+                <str/>
+            </if>
+        </line>
+        <line>
+            <str> </str>
+        </line>
+        <line>
+            <if>
+                <not>
+                    <equal>
+                        <var>offhandname</var>
+                        <str/>
+                    </equal>
+                </not>
+                <str>{offhandlargeicon}  {offhandname} × {offhandquantity}</str>
+                <str/>
+            </if>
+        </line>
+    </lines>
+    <lines at="middlecenter">
+        <line>
+            <str>$e{mouseovername}</str>
+        </line>
+        <line>
+            <str> </str>
+        </line>
+        <line>
+            <str> </str>
+        </line>
+    </lines>
+    <lines at="middleright">
+        <line>
+            <if>
+                <greater>
+                    <var>potiondurationticks0</var>
+                    <str>0</str>
+                </greater>
+                <str>{potioneffect0}  {potionduration0} {potionlargeicon0}</str>
+                <str/>
+            </if>
+        </line>
+        <line>
+            <str> </str>
+        </line>
+        <line>
+            <if>
+                <greater>
+                    <var>potiondurationticks1</var>
+                    <str>0</str>
+                </greater>
+                <str>{potioneffect1}  {potionduration1} {potionlargeicon1}</str>
+                <str/>
+            </if>
+        </line>
+    </lines>
+    <lines at="bottomleft">
+        <line>
+            <str>$e速度  $f{speedxz} m/s</str>
+        </line>
+        <line>
+            <str>$e实体  $f{entitiesrendered} / {entitiestotal}</str>
+        </line>
+        <line>
+            <str> </str>
+        </line>
+    </lines>
+    <lines at="bottomcenter">
+        <line>
+            <str>$a{health} $f/ $a{maxhealth}</str>
+        </line>
+    </lines>
+    <lines at="bottomright">
+        <line>
+            <max>
+                <var>helmetmaxdamage</var>
+                <str>1</str>
+                <str>{helmetdamageleft}  {helmeticon}</str>
+                <str/>
+            </max>
+        </line>
+        <line>
+            <max>
+                <var>chestplatemaxdamage</var>
+                <str>1</str>
+                <str>{chestplatedamageleft}  {chestplateicon}</str>
+                <str/>
+            </max>
+        </line>
+        <line>
+            <max>
+                <var>leggingsmaxdamage</var>
+                <str>1</str>
+                <str>{leggingsdamageleft}  {leggingsicon}</str>
+                <str/>
+            </max>
+        </line>
+        <line>
+            <max>
+                <var>bootsmaxdamage</var>
+                <str>1</str>
+                <str>{bootsdamageleft}  {bootsicon}</str>
+                <str/>
+            </max>
+        </line>
+    </lines>
+</config>

@@ -43,6 +43,7 @@ neoForge {
 
         server {
             server()
+            gameDirectory = file('run/server')
             programArgument '--nogui'
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
@@ -105,13 +106,13 @@ publishing {
     }
     repositories {
         maven {
-            url "file://${project.projectDir}/repo"
+            url = "file://${project.projectDir}/repo"
         }
     }
 }
 
 tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8' 
+    options.encoding = 'UTF-8'
 }
 
 idea {
@@ -119,4 +120,28 @@ idea {
         downloadSources = true
         downloadJavadoc = true
     }
+}
+
+tasks.named('jar', Jar) {
+    from('LICENSE') { into('META-INF') }
+}
+
+sourceSets {
+    verification {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += compileClasspath
+    }
+}
+
+def layoutTest = tasks.register('layoutTest', JavaExec) {
+    group = 'verification'
+    description = 'Check layout codecs, expression evaluation and compatibility with upstream tags.'
+    dependsOn verificationClasses
+    classpath = sourceSets.verification.runtimeClasspath
+    mainClass = 'com.gctn.ingameinfoxmlnirvana.layout.LayoutTest'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+}
+
+tasks.named('test') {
+    dependsOn layoutTest
 }

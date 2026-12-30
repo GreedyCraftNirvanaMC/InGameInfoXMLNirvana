@@ -1,0 +1,193 @@
+abrfinedirection playerposition 1
+abrroughdirection playerposition 1
+airticks playergeneral 1
+alive playergeneral 1
+aqua formatting 1 cyan celeste diamond
+armor playergeneral 1 armorpoints
+axisdirection playerposition 1
+biome world 1
+biomeid world 1
+black formatting 1
+blue formatting 1 lightblue indigo
+bold formatting 1 b
+bootsdamage playerequipment 1
+bootsdamageleft playerequipment 1
+bootsicon playerequipment 1
+bootslargeicon playerequipment 1
+bootsmaxdamage playerequipment 1
+bootsname playerequipment 1
+bootsquantity playerequipment 1
+bootsuniquename playerequipment 1
+burning playergeneral 1
+chestplatedamage playerequipment 1
+chestplatedamageleft playerequipment 1
+chestplateicon playerequipment 1
+chestplatelargeicon playerequipment 1
+chestplatemaxdamage playerequipment 1
+chestplatename playerequipment 1
+chestplatequantity playerequipment 1
+chestplateuniquename playerequipment 1
+chunkoffsetx playerposition 1
+chunkoffsetz playerposition 1
+chunkx playerposition 1
+chunkz playerposition 1
+darkaqua formatting 1 darkcyan turquoise
+darkblue formatting 1 navy
+darkgreen formatting 1
+darkgrey formatting 1 darkgray charcoal
+darkpurple formatting 1 purple violet
+darkred formatting 1
+day time 1
+daytime world 1
+difficulty world 1
+difficultyid world 1
+dimension world 1
+dimensionid world 1
+direction playerposition 1
+directionhud playerposition 1
+eating playergeneral 1
+entitiesrendered misc 1
+entitiestotal misc 1
+exhaustion playergeneral 1 foodexhaustion
+finedirection playerposition 1
+foodlevel playergeneral 1 foodpoints
+fps misc 1
+gamemode playergeneral 1
+gamemodeid playergeneral 1
+gold formatting 1 orange
+gray formatting 1 grey lightgray lightgrey
+green formatting 1 brightgreen lightgreen lime
+hardcore world 1
+health playergeneral 1 healthpoints
+helmetdamage playerequipment 1
+helmetdamageleft playerequipment 1
+helmeticon playerequipment 1
+helmetlargeicon playerequipment 1
+helmetmaxdamage playerequipment 1
+helmetname playerequipment 1
+helmetquantity playerequipment 1
+helmetuniquename playerequipment 1
+horsehealth riding 1
+horsejumpstrength riding 1 horsejumpstr
+horsemaxhealth riding 1
+horsespeed riding 1
+humidity world 1
+invisible playergeneral 1
+inwater playergeneral 1 underwater
+italic formatting 1 italics i
+leggingsdamage playerequipment 1
+leggingsdamageleft playerequipment 1
+leggingsicon playerequipment 1
+leggingslargeicon playerequipment 1
+leggingsmaxdamage playerequipment 1
+leggingsname playerequipment 1
+leggingsquantity playerequipment 1
+leggingsuniquename playerequipment 1
+light playergeneral 1
+lighteye playergeneral 1
+lightnosun playergeneral 1
+lightnosuneye playergeneral 1
+lightpurple formatting 1 magenta pink
+lightsun playergeneral 1
+lightsuneye playergeneral 1
+loadedchunks misc 1
+localdifficulty world 1
+localtemperature world 1
+mainhanddamage playerequipment 1
+mainhanddamageleft playerequipment 1
+mainhandicon playerequipment 1
+mainhandlargeicon playerequipment 1
+mainhandmaxdamage playerequipment 1
+mainhandname playerequipment 1
+mainhandquantity playerequipment 1
+mainhanduniquename playerequipment 1
+maxairticks playergeneral 1
+maxfoodlevel playergeneral 1 maxfoodpoints
+maxhealth playergeneral 1 maxhealthpoints
+mctime12 time 1
+mctime24 time 1 mctime
+mctimeh time 1
+mctimem time 1
+memfree misc 1
+memmax misc 1
+memtotal misc 1
+memused misc 1
+moonphase world 1
+mouseoverid mouseover 1
+mouseovermetadata mouseover 1
+mouseovername mouseover 1
+mouseoverpowerinput mouseover 1
+mouseoverpowerstrong mouseover 1
+mouseoverpowerweak mouseover 1
+mouseoveruniquename mouseover 1
+nearbyplayerdistance nearbyplayer 16
+nearbyplayericon nearbyplayer 16
+nearbyplayername nearbyplayer 16
+nextweatherchange world 1 nextrain
+obfuscated formatting 1 random
+offhanddamage playerequipment 1
+offhanddamageleft playerequipment 1
+offhandicon playerequipment 1
+offhandlargeicon playerequipment 1
+offhandmaxdamage playerequipment 1
+offhandname playerequipment 1
+offhandquantity playerequipment 1
+offhanduniquename playerequipment 1
+ping misc 1
+pingicon misc 1
+pitch playerposition 1
+playerlevel playergeneral 1
+potionduration playerpotion 32
+potiondurationticks playerpotion 32
+potioneffect playerpotion 32
+potionicon playerpotion 32
+potionlargeicon playerpotion 32
+potionnegative playerpotion 32
+raining world 1
+red formatting 1 lightred salmon
+reset formatting 1 r
+resourcepack misc 1
+riding playergeneral 1
+ridinghorse riding 1
+rltime12 time 1
+rltime24 time 1 rltime
+roughdirection playerposition 1
+saturation playergeneral 1 foodsaturation
+score playergeneral 1
+seed world 1
+server misc 1
+serverip misc 1
+servername misc 1
+serverport misc 1
+slimechunk world 1
+slimes world 1
+sneaking playergeneral 1
+snowing world 1
+speed playerposition 1
+speedx playerposition 1
+speedxz playerposition 1
+speedy playerposition 1
+speedz playerposition 1
+sprinting playergeneral 1
+strikethrough formatting 1 strike s
+temperature world 1
+thundering world 1
+underline formatting 1 u
+username playergeneral 1
+wet playergeneral 1
+white formatting 1
+worldname world 1
+worldsize world 1
+worldsizemb world 1
+x playerposition 1 xr
+xi playerposition 1
+xpcap playergeneral 1
+xpthislevel playergeneral 1
+xpuntilnext playergeneral 1
+y playerposition 1 yr
+yellow formatting 1
+yeye playerposition 1 yeyer
+yeyei playerposition 1
+yi playerposition 1
+z playerposition 1 zr
+zi playerposition 1
