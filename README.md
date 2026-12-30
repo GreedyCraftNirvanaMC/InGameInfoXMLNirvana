@@ -1,9 +1,16 @@
 # InGameInfoXMLNirvana
 
+[![Build](https://github.com/GreedyCraftNirvanaMC/InGameInfoXMLNirvana/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/GreedyCraftNirvanaMC/InGameInfoXMLNirvana/actions/workflows/build.yml)
+
 A configurable Minecraft 1.21.1 HUD for **NeoForge 21.1.268** and Java 21. Install
 `ingameinfoxmlnirvana-1.21.1-1.0.0.jar` in the client's `mods/` directory. Minecraft
 and NeoForge supply all runtime dependencies. The client can join a server without
 this mod. Server installation is optional.
+
+Download the JAR from **Artifacts** on a successful [main branch build](https://github.com/GreedyCraftNirvanaMC/InGameInfoXMLNirvana/actions/workflows/build.yml?query=branch%3Amain).
+Extract the ZIP before installation. GitHub keeps each artifact for seven days.
+The build summary lists the JAR's SHA-256 checksum. See the [changelog](CHANGELOG.md)
+for version history.
 
 The built-in HUD shows the game clock, biome, light, experience, FPS, entity
 counts, held items, armor durability and status effects. The layout language
